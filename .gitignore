@@ -1,0 +1,9 @@
+# исходные данные скачиваются автоматически функцией tsa.data.load_raw()
+data/*.xlsx
+data/*.zip
+data/*.parquet
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+.DS_Store
